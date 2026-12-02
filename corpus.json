@@ -1,0 +1,21 @@
+{
+ "corpus": "br/pernambuco/municipal/acts",
+ "path": "brazil/pernambuco/municipal/acts",
+ "acts": 49,
+ "future_branch": "futuro",
+ "publisher": "Câmaras Municipais de Pernambuco (SAPL)",
+ "name": "Pernambuco: municipal chambers",
+ "code": "BR-PE-MUNICIPAL",
+ "language": "pt",
+ "coverage": "49 acts, 49 dated versions from 2025-12-30 to 2026-09-22; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2025-12-30",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmaras Municipais de Pernambuco (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
